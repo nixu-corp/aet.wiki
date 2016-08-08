@@ -1,7 +1,7 @@
 ### Principles & Values ###
 **Modular**: The project aims at being modular and providing fine-grained control for the user. This means that all scripts are supposed to work independently by either using configuration files or command-line arguments as data. Exceptions are utility scripts containing common functions and global variables. These can be sourced into other scripts when needed.
 
-**Defensive**: All of the scripts are to be written defensively, meaning that nothing will be assumed and everything is checked. Examples are file and directory existence checks. If something fails, restrict funtionality from the user. Functions are to return as quickly as possible.
+**Defensive**: All of the scripts are to be written defensively, meaning that nothing will be assumed and everything is checked. Examples are file and directory existence checks. If something fails, restrict functionality from the user. Functions are to return as quickly as possible.
 
 **Readable**: One of the important things about code is that it is read many more times than it is written. The code has to be readable and easy to understand. Practically this means that variables should be named well, no 'aa' variables. Functions are short and do one thing only. The function name should convey the purpose of the function. 
 
