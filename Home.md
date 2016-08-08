@@ -1,5 +1,3 @@
-## Content table ##
----
 * Getting Started
   - [Setting up the environment](Setting-up-environment)
   - [Running the emulator](Running-the-emulator)
