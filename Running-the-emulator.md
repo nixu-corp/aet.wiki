@@ -6,7 +6,7 @@ to execute one command.
 ### Run command ###
 ---
 ```
-bin/run-env.sh [Android SDK installation directory] [AVD name]
+bin/run-emulator.sh [Android SDK installation directory] [AVD name]
 ```
 Where:
 
