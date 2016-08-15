@@ -15,7 +15,7 @@ before making any modifications to them. This is useful if you want to be able
 to revert back to this earlier state. You can change the directory to your
 liking but the default value should suffice._
 
-`backup_filename_postfix` = _If a postfix is specified then it will be used instead of a timestamp_
+`backup_filename_postfix` = _If a postfix is specified then it will be used, otherwise a timestamp will be used._
 
 `ramdisk_modification_file` = _Path to a file describing the changes that are to be made to the ramdisk disk
 image. Just change the `<project root>` tag to the project root folder._
