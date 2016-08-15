@@ -12,6 +12,8 @@
   - Coming soon!
 * Manual guides
   - [Manual setup](Manual-setup)
+  - [Manual emulation detection evasion (Offline)](Manual-emulation-detection-evasion-(Offline))
+  - [Manual root detection evasion (Online)](Manual-root-detection-evasion-(Online))
 * For developers
   - [Contributing](Contribute)
   - [Integration](Integration)
