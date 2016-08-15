@@ -4,7 +4,7 @@
 
 ### Edit configuration file ###
 ---
-Open `conf/modify-env.conf` in your favourite text editor and modify the it as described below.
+Open `conf/emulation-detection-evasion.conf` in your favourite text editor and modify the it as described below.
 
 `system_img_dir_file` = _This is the file containing the paths to the system image directories. Note
 that this does not contain the paths themselves, but a file containing them.
