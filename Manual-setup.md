@@ -35,8 +35,8 @@ This step is optional and not needed for the emulation to work. But it is encour
 
 For Linux (terminal):
 ```
-$ cd ~/Downloads                                               # Navigate to download folder
-$ sudo unzip android-studio-ide-<version>-linux.zip -d /opt    # Replace the filename with your downloaded zip filename
+$ cd ~/Downloads                                             # Navigate to download folder
+$ sudo unzip android-studio-ide-<version>-linux.zip -d ~/    # Replace the filename with your downloaded zip filename
 ```
 
 For Windows:
@@ -57,7 +57,7 @@ If you have Android Studio installed, just run it and follow the instructions. O
 For Linux:
 ```
 $ cd ~/Downloads
-$ tar -zxvf android-sdk_<version>-linux.tgz /home
+$ tar -zxvf android-sdk_<version>-linux.tgz ~/
 ```
 
 For Windows:
@@ -74,7 +74,7 @@ The preferred way is to open up Android Studio and launch SDK Manager GUI from t
 
 For Linux:
 ```
-$ cd /home/android-sdk/tools/
+$ cd ~/android-sdk/tools/
 $ ./android
 ```
 
@@ -107,7 +107,7 @@ The preferred way is to open up Android Studio and launch AVD Manager GUI from t
 
 For Linux:
 ```
-$ cd /home/android-sdk/tools/
+$ cd ~/android-sdk/tools/
 $ ./android avd
 ```
 
@@ -117,7 +117,7 @@ For Windows:
 > android.bat avd
 ```
 
-For Linux:
+For Mac:
 ```
 $ cd /Users/<username>/android-sdk/tools/
 $ ./android avd
@@ -131,7 +131,7 @@ Remember that you need to install system images before creating AVDs!
 ---
 Now you have installed the Android SDK and you can verify the installation by firing up one of the AVDs you created, either from the AVD Manager or from the terminal:
 ```
-$ cd /home/android-sdk/tools/
+$ cd ~/android-sdk/tools/
 $ ./emulator -avd <AVD name>
 ```
 
