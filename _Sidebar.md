@@ -9,7 +9,7 @@
   - [Advanced modification of environment](Advanced-modification-of-environment)
   - [Reverting modifications](Reverting-modifications)
 * Root detection evasion
-  - Coming soon!
+  - [Root detection evasion](Root-detection-evasion)
 * Manual guides
   - [Manual setup](Manual-setup)
   - [Manual emulation detection evasion (Offline)](Manual-emulation-detection-evasion-(Offline))
