@@ -49,7 +49,7 @@ to a system image directory.
 ---
 After modifying the configuration file you can run the following command:
 ```
-bin/setup-env.sh --environment conf/modify-env.conf
+bin/setup-env.sh --emulator conf/modify-env.conf
 ```
 **Important**: Remember that the script must have the right access to the files and folders
 specified in the configuration file, so if they only are accessible to
