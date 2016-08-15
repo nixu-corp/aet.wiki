@@ -6,19 +6,21 @@
 ---
 Open `conf/modify-env.conf` in your favourite text editor and modify the it as described below.
 
-`System image directory file` = _This is the file containing the paths to the system image directories. Note
+`system_img_dir_file` = _This is the file containing the paths to the system image directories. Note
 that this does not contain the paths themselves, but a file containing them.
 Just change the `<project root>` tag to the project root folder._
 
-`Backup directory` = _This directory is used to backup the state of the ramdisk and system disk image
+`backup_directory` = _This directory is used to backup the state of the ramdisk and system disk image
 before making any modifications to them. This is useful if you want to be able
 to revert back to this earlier state. You can change the directory to your
 liking but the default value should suffice._
 
-`Ramdisk modification file` = _Path to a file describing the changes that are to be made to the ramdisk disk
+`backup_filename_postfix` = _If a postfix is specified then it will be used instead of a timestamp_
+
+`ramdisk_modification_file` = _Path to a file describing the changes that are to be made to the ramdisk disk
 image. Just change the `<project root>` tag to the project root folder._
 
-`System modification file` = _Path to a file describing the changes that are to be made to the system disk
+`system_modification_file` = _Path to a file describing the changes that are to be made to the system disk
 image. Just change the `<project root>` tag to the project root folder._
 
 ### Edit system image directory file
