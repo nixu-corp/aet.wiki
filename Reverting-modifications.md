@@ -8,7 +8,7 @@ Because you can specify the modification file when modifying the environment we 
 ---
 First we backup and modify the environment:
 ```
-bin/setup-env.sh -m conf/modify-env.conf --backup
+bin/setup-env.sh --emulator conf/emulator-detection-evasion.conf --backup
 ```
 
 Then we open the _modify-env.conf_ file and edit the lines to:
@@ -19,7 +19,7 @@ system_modification_file=<backup directory>/<system_backup_file>
 
 And after that:
 ```
-bin/setup-env.sh -m conf/modify-env.conf
+bin/setup-env.sh --emulator conf/emulator-detection-evasion.conf
 ```
 
 ### Tips & Tricks ###
