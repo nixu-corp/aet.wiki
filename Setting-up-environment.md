@@ -79,7 +79,7 @@ the setup configuration file.
 Now that everything is setup correctly, you can go ahead and run the following
 command:
 ```
-bin/setup-env.sh --environment conf/setup-tools.conf
+bin/setup-env.sh --create conf/setup-tools.conf
 ```
 **Important**: Remember that the script must have the right access to the files and folders
 specified in the configuration file, so if the folder is only accessible to
