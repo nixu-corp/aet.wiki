@@ -3,16 +3,16 @@ finally ready to run the emulator. This is not difficult and you only need
 to execute one command.
 
 
-### Run command ###
+### Execute command ###
 ---
 ```
-bin/run-emulator.sh [Android SDK installation directory] [AVD name]
+$ bin/run-emulator.sh [Android SDK installation directory] [AVD name]
 ```
 Where:
 
-_Android SDK installation directory_ is the directory defined in _setup-tools.conf_
+`Android SDK installation directory` = The directory defined in `setup-tools.conf`
 
-_AVD name_ is the name of the AVD you want to start
+`AVD name` = The name of the AVD you want to start
 
 
 ### Troubleshooting ###
