@@ -11,7 +11,7 @@ Create emulator detection resistant environment:
 $ bin/setup-env.sh --emulator conf/emulation-detection-evasion.conf
 ```
 
-Create emulator detection resistant environment with backup:
+Create emulator detection resistant environment with backup (recommended):
 ```
 $ bin/setup-env.sh --emulator conf/emulation-detection-evasion.conf --backup
 ```
