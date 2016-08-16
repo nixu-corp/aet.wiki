@@ -1,4 +1,4 @@
-There are default configurations that work just fine but if you want to modify them you can use this page as a reference.
+There are **default configurations** that work just fine but if you want to modify them you can use this page as a reference.
 
 ### Edit configuration file ###
 ---
