@@ -1,14 +1,14 @@
 **Note**: If you have not setup your environment, please do so. You can use the
 [setup guide](Setting-up-environment) as a reference.
 
+There are already **default configurations** in place, but if you want you can change them. You can use this page as a reference.
 
 ### Edit configuration file ###
 ---
 Open `conf/emulation-detection-evasion.conf` in your favourite text editor and modify the it as described below.
 
 `system_img_dir_file` = _This is the file containing the paths to the system image directories. Note
-that this does not contain the paths themselves, but a file containing them.
-Just change the `<project root>` tag to the project root folder._
+that this does not contain the paths themselves, but a file containing them._
 
 `backup_directory` = _This directory is used to backup the state of the ramdisk and system disk image
 before making any modifications to them. This is useful if you want to be able
@@ -18,10 +18,10 @@ liking but the default value should suffice._
 `backup_filename_postfix` = _If a postfix is specified then it will be used, otherwise a timestamp will be used._
 
 `ramdisk_modification_file` = _Path to a file describing the changes that are to be made to the ramdisk disk
-image. Just change the `<project root>` tag to the project root folder._
+image._
 
 `system_modification_file` = _Path to a file describing the changes that are to be made to the system disk
-image. Just change the `<project root>` tag to the project root folder._
+image._
 
 ### Edit system image directory file
 ---
