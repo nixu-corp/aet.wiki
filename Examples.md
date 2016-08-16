@@ -3,22 +3,22 @@ Here is a few samples of how to run the script. Please refer to the [Setup](Sett
 ---
 Set up environment:
 ```
-bin/setup-env.sh --create conf/setup-tools.conf
+$ bin/setup-env.sh --create conf/setup-tools.conf
 ```
 
 Create emulator detection resistant environment:
 ```
-bin/setup-env.sh --emulator conf/emulation-detection-evasion.conf
+$ bin/setup-env.sh --emulator conf/emulation-detection-evasion.conf
 ```
 
 Create emulator detection resistant environment with backup:
 ```
-bin/setup-env.sh --emulator conf/emulation-detection-evasion.conf --backup
+$ bin/setup-env.sh --emulator conf/emulation-detection-evasion.conf --backup
 ```
 
 Create root detection resistant environment:
 ```
-bin/setup-env.sh --root conf/root-detection-evasion.conf
+$ bin/setup-env.sh --root conf/root-detection-evasion.conf
 ```
 ---
 To run the script in silent mode, suppressing output: Add the `-s` flag.
