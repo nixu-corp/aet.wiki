@@ -11,11 +11,18 @@ First we backup and modify the environment:
 bin/setup-env.sh --emulator conf/emulator-detection-evasion.conf --backup
 ```
 
-Then we open the _modify-env.conf_ file and edit the lines to:
+Then we open the `emulator-detection-evasion.conf` file and edit the lines:
 ```
 ramdisk_modification_file=<backup directory>/<ramdisk_backup_file>
 system_modification_file=<backup directory>/<system_backup_file>
 ```
+Where,
+
+`backup directory` = The same as the one that is specified a few lines above.
+
+`ramdisk_backup_file` = build.prop + postfix
+
+`system_backup_file` = default.prop + postfix
 
 And after that:
 ```
@@ -24,6 +31,6 @@ bin/setup-env.sh --emulator conf/emulator-detection-evasion.conf
 
 ### Tips & Tricks ###
 ---
-* Create a different _modify-env.conf_ configuration file named eg. _revert-env.conf_ where you have specified the modification files. This makes it easier to revert changes since you don't need to edit any files, just supply the script another configuration file.  
+* Create a different _modify-env.conf_ configuration file named eg. `revert-env.conf` where you have specified the modification files. This makes it easier to revert changes since you don't need to edit any files, just supply the script another configuration file.  
 But this also means that the `backup_filename` must be set, otherwise the backup filename will be a combination of backup file type (ramdisk or system) and a timestamp. This will of course not work with your static backup filename in your _revert-env.conf_ file
 * Always first make a backup, just in case you ever need it. There is no need to backup everytime, but it is a good habit to always backup the first time.
