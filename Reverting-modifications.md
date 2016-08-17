@@ -20,9 +20,9 @@ Where,
 
 `backup directory` = The same as the one that is specified a few lines above.
 
-`ramdisk_backup_file` = build.prop + postfix
+`ramdisk_backup_file` = default.prop + postfix
 
-`system_backup_file` = default.prop + postfix
+`system_backup_file` = build.prop + postfix
 
 And after that:
 ```
